@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1043030053186",
+    "project_id": "justlogin-bef00",
+    "storage_bucket": "justlogin-bef00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043030053186:android:d18e9f0edb4732a0e1b8db",
+        "android_client_info": {
+          "package_name": "com.example.login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWRVnhAmkARJLqcyssSO2CT2w_jPe8AOQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
